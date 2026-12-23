@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **WolfCore Dev se mudó a [github.com/lacuevadezenpas/WolfCore-Dev](https://github.com/lacuevadezenpas/WolfCore-Dev).** Descargue desde allí la versión más reciente y siga allí las novedades. Si ya tiene WolfCore Dev instalado no tiene que hacer nada: la aplicación se actualiza sola a la 1.0.0 y desde entonces busca las versiones nuevas en la página nueva.
+
 <h1 align="center">WolfCore Dev</h1>
 
 <p align="center"><strong>Su entorno de desarrollo local para Windows, Linux y macOS, todo en una sola aplicación.</strong><br />
